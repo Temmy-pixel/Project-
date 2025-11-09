@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - CommunityConnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg class="icon-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="logo-text">CommunityConnect</span>
+            </div>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="directory.html" class="nav-link">Directory</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contact Content -->
+    <section class="contact-section">
+        <div class="container-small">
+            <h1 class="page-title">Contact Us</h1>
+            
+            <div class="content-card">
+                <p class="content-text">
+                    Have questions or want to list your business? We'd love to hear from you!
+                </p>
+
+                <!-- Success Message -->
+                <div id="successMessage" class="success-message" style="display: none;">
+                    Thank you for your message! We'll get back to you soon.
+                </div>
+
+                <!-- Contact Form -->
+                <div class="form-container">
+                    <div class="form-group">
+                        <label class="form-label">Name *</label>
+                        <input 
+                            type="text" 
+                            id="nameInput" 
+                            class="form-input"
+                        >
+                        <span id="nameError" class="error-message"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email *</label>
+                        <input 
+                            type="email" 
+                            id="emailInput" 
+                            class="form-input"
+                        >
+                        <span id="emailError" class="error-message"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Message *</label>
+                        <textarea 
+                            id="messageInput" 
+                            rows="5" 
+                            class="form-input form-textarea"
+                        ></textarea>
+                        <span id="messageError" class="error-message"></span>
+                    </div>
+
+                    <button id="submitBtn" class="btn-submit">
+                        Send Message
+                    </button>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="contact-info-card">
+                <h2 class="content-title">Get In Touch</h2>
+                <div class="contact-info-list">
+                    <div class="contact-info-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        <span>contact@communityconnect.com</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <span>(555) 999-0000</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span>123 Community Lane, Your City, ST 12345</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <svg class="icon-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span class="logo-text">CommunityConnect</span>
+            </div>
+            <p class="footer-text">Supporting local businesses, strengthening our community</p>
+            <p class="footer-copyright">© 2024 CommunityConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="contact.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
